@@ -662,13 +662,18 @@
       {
         "filename": "PCB.kicad_sch",
         "name": "PCB",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "465afbbf-4951-4381-b697-b4eaee35efa0"
       }
     ],
-    "used_designators": "",
+    "used_designators": "SW1-3,U1-2",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "465afbbf-4951-4381-b697-b4eaee35efa0",
+      "PCB"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
