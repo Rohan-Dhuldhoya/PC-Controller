@@ -3,7 +3,7 @@ title: "PC Controller"
 github: "https://github.com/Rohan-Dhuldhoya/PC-Controller"
 description: "Bluetooth Joystick for Bluetooth enabled devices"
 created_at: "2026-11-25"
-total_time: "4h"
+total_time: "6h"
 ---
 
 # November 28, 2026: Researched parts
@@ -20,5 +20,14 @@ I found out a few parts. Some parts that we found include the power switch, ESP3
 ![](https://fabricate.hackclub-assets.com/1c5c11e7796a88efb6b8824d0973fc6c909d1b0e38fbf3b96eea51ac815a5959/image-png/Screenshot%20From%202026-11-28%2015-37-59.png)
 
 I finished creating the schematic. I added the symbols and footprints. I will clean up the schematic tomorrow to make sure it is polished, and then move on to the PCB.
+
+**Total time spent: 2h**
+
+# November 29, 2026: Fixed Schematic and started routing the PCB
+<!-- fabricate:entry 4209 -->
+
+![](https://fabricate.hackclub-assets.com/321e81c015bd2fd0e1a496ad4a67dc9d31a97093153e2dbf7bee777954ed2e79/image-png/Screenshot%20From%202026-11-29%2015-25-20.png)
+![](https://fabricate.hackclub-assets.com/795dfc066e8808afaae878f2dd8dae3b1fb4336b708149e9da5781e2c9b370fe/image-png/Screenshot%20From%202026-11-29%2014-56-12.png)
+I finished the schematic and started routing the PCB. Something I learned was that it is quite complicated to finish the footprints and then start the PCB. I am most excited about 3d modelling the case.
 
 **Total time spent: 2h**
