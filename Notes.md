@@ -53,3 +53,11 @@ Research Notes: Printed Circuit Boards (PCBs)
 In my own words, the PCB is essentially what is under the hood but then the casing is like the polished feel!
 
 I will be using the Seeed Studio XIAO ESP32-S3 because it has everything I need, Bluetooth via antenna, built in charging, USB-C and has Wi-Fi.
+
+Notes
+- Everything connect to a ground
+- ground comes from the power source
+- when you plug in, has ground connection.
+- for example taring on scale.
+- your battery has the voltage and the ground.
+- the ESP32, can do 5v, 3.3v, which is the output.
