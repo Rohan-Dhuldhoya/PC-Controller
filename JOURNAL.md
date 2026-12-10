@@ -3,7 +3,7 @@ title: "PC Controller"
 github: "https://github.com/Rohan-Dhuldhoya/PC-Controller"
 description: "Bluetooth Joystick for Bluetooth enabled devices"
 created_at: "2026-11-25"
-total_time: "6h"
+total_time: "7h"
 ---
 
 # November 28, 2026: Researched parts
@@ -31,3 +31,11 @@ I finished creating the schematic. I added the symbols and footprints. I will cl
 I finished the schematic and started routing the PCB. Something I learned was that it is quite complicated to finish the footprints and then start the PCB. I am most excited about 3d modelling the case.
 
 **Total time spent: 2h**
+
+# December 9, 2026: FInished the PCB
+<!-- fabricate:entry 5683 -->
+
+![](https://fabricate.hackclub-assets.com/a1194800b6be945c68671503ef52d614c85d5cd57b399a3aa8c01fbcc1c8249e/image-png/Screenshot%20From%202026-12-09%2018-59-51.png)
+I completed the PCB and ready to start the CAD. I finished routing it and I punched holes into the board, which I made. In addition, I'm ready for the CAD!
+
+**Total time spent: 1h**
