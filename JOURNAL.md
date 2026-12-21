@@ -3,7 +3,7 @@ title: "PC Controller"
 github: "https://github.com/Rohan-Dhuldhoya/PC-Controller"
 description: "Bluetooth Joystick for Bluetooth enabled devices"
 created_at: "2026-11-25"
-total_time: "10h 30m"
+total_time: "11h 30m"
 ---
 
 # November 28, 2026: Researched parts
@@ -57,3 +57,12 @@ I don't really like making the CAD, but I finally finished it. I can't wait to g
 ![](https://fabricate.hackclub-assets.com/525770d2e7b5a14bb8ba01322bde83df1a9f0c360743378540f89930d0fc4494/image-png/image.png)
 
 **Total time spent: 2h**
+
+# December 21, 2026: Import libs
+<!-- fabricate:entry 7308 -->
+
+I started the process of coding by importing the libraries. I am excited to take this project further by introducing advanced features such as, double clicking to open thing and copy paste things from the internet.
+
+![](https://fabricate.hackclub-assets.com/8dabf897656741fb369d5ba4b521548836f90cd22d96d99077f9f122032c4d06/image-png/image.png)
+
+**Total time spent: 1h**
