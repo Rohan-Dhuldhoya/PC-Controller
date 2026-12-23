@@ -32,7 +32,7 @@ left_btn = Button(left_pin) # One button = one clicks (Debouncer due to physics,
 right_pin = digitalio.DigitalInOut(board.D3)
 right_pin.direction = digitalio.Direction.INPUT
 right_pin.pull = digitalio.Pull.UP
-right_btn = Button(left_pin)
+right_btn = Button(right_pin)
 
 
 # Calibration (Used a bit help from Google for this. This is because I need to learn about deadzones, and mathematical centers.)
@@ -52,6 +52,8 @@ while True:
         if not ble.advertising:
             ble.start_advertising(advertisement)
         time.sleep(0.1)
+        continue
+
     left_btn.update()
     right_btn.update()
 
@@ -67,6 +69,7 @@ while True:
     move_x = get_speed(x_axis.value)
     move_y = get_speed(y_axis.value)
 
-    if move_x !=0 or move_y !=0 # Sends a packet if there a movement of the joystick.
+    if move_x !=0 or move_y !=0: # Sends a packet if there a movement of the joystick
+        mouse.move(x=move_x, y=move_y)
 
     time.sleep(0.01) # Pauses for smooth tracking instead of rapid movements.
