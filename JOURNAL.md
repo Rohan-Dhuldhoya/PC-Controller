@@ -3,7 +3,7 @@ title: "PC Controller"
 github: "https://github.com/Rohan-Dhuldhoya/PC-Controller"
 description: "Bluetooth Joystick for Bluetooth enabled devices"
 created_at: "2026-11-25"
-total_time: "13h 30m"
+total_time: "14h 30m"
 ---
 
 # November 28, 2026: Researched parts
@@ -74,3 +74,11 @@ I have finished the coding part and added everything I wanted to add to my proje
 ![](https://fabricate.hackclub-assets.com/9d1fd1310249d7a5625e13acea8d21aa883d2819cf85c672aba7734f3b2b63dc/image-png/image.png)
 
 **Total time spent: 2h**
+
+# December 23, 2026 (entry 2): Fixed some bugs
+<!-- fabricate:entry 7558 -->
+
+I finally finished my code. Finished fixing bugs: connection bugs, mixing up left and right and finally a colon. In addition, I learned a little bit of how bluetooth connection works.
+![](https://fabricate.hackclub-assets.com/e898b42066d1864d15845010c71b32f89333145175d95a81c48fa91d213a9a88/image-png/image.png)
+
+**Total time spent: 1h**
