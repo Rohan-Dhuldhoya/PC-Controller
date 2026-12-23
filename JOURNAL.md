@@ -3,7 +3,7 @@ title: "PC Controller"
 github: "https://github.com/Rohan-Dhuldhoya/PC-Controller"
 description: "Bluetooth Joystick for Bluetooth enabled devices"
 created_at: "2026-11-25"
-total_time: "11h 30m"
+total_time: "13h 30m"
 ---
 
 # November 28, 2026: Researched parts
@@ -66,3 +66,11 @@ I started the process of coding by importing the libraries. I am excited to take
 ![](https://fabricate.hackclub-assets.com/8dabf897656741fb369d5ba4b521548836f90cd22d96d99077f9f122032c4d06/image-png/image.png)
 
 **Total time spent: 1h**
+
+# December 23, 2026: Completed coding
+<!-- fabricate:entry 7542 -->
+
+I have finished the coding part and added everything I wanted to add to my project. I will review later to fix problems. The most fun part was setting up Bluetooth advertising.
+![](https://fabricate.hackclub-assets.com/9d1fd1310249d7a5625e13acea8d21aa883d2819cf85c672aba7734f3b2b63dc/image-png/image.png)
+
+**Total time spent: 2h**
