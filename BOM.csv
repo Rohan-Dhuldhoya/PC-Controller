@@ -1,0 +1,13 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+Seeed Studio XIAO ESP32-S3,Part,1,7.49,7.49,https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/113991114/19285530?gclsrc=aw.ds&gad_source=1&gad_campaignid=20243136172&gbraid=0AAAAADrbLlg9dlz4jbMnozF99HqyaMNe6&gclid=EAIaIQobChMI57aJhMfqmAMVGjWHAx2a_RqjEAQYASABEgKkBfD_BwE,DigiKey,Grant,
+Analog Thumbstick Module,Part,1,2.50,2.50,https://www.digikey.com/en/products/detail/adafruit-industries-llc/2765/6193582?s=N4IgTCBcDaIIwFYwA4C0cDsBmADKgcgCIgC6AvkA,DigiKey,Grant,
+Tactile Push Buttons,Part,2,0.30,0.60,https://www.digikey.com/en/products/detail/e-switch/TL1105AF160Q/80826?s=N4IgTCBcDaIKIHECMAOMBOAtAOQCIgF0BfIA,DigiKey,Grant,
+3.7V@350mAh Lithium-ion,Part,1,5.95,5.95,https://www.digikey.com/en/products/detail/adafruit-industries-llc/4237/10244663?s=N4IgTCBcDaIIwFYwA4C0AWMBmA7KgcgCIgC6AvkA,DigiKey,Grant,
+JST Connecter,Part,1,0.12,0.12,https://www.digikey.com/en/products/detail/jst-sales-america-inc/S2B-PH-K-S/926626?s=N4IgTCBcDaICwFYEFoCMB2VBOZA5AIiALoC%2BQA,DigiKey,Grant,
+Power Switch,Part,1,0.72,0.72,https://www.digikey.com/en/products/detail/e-switch/EG1218/101726?s=N4IgTCBcDaIKIHECMBOADAZgLQDkAiIAugL5A,DigiKey,Grant,
+Shipping,Shipping,1,4.99,4.99,,DigiKey,Grant,
+Taxes and Tariffs,Tax or fee,1,2.31,2.31,,DigiKey,Grant,
+PCB,PCB,1,2.00,2.00,,JLCPCB,Grant,
+PCB Shipping,Shipping,1,3.30,3.30,,JLCPCB,Grant,
+PCB Taxes,Tax or fee,1,0.35,0.35,,JLCPCB,Grant,
+Total,,,,30.33,,,,
