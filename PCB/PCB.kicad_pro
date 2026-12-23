@@ -528,7 +528,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Production/",
       "specctra_dsn": "",
       "step": "PCB.step",
       "vrml": ""
